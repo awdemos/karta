@@ -111,3 +111,7 @@ Unit tests live next to the code (`*_test.go` in the same package). Mocks are re
 - Conduct concerns: `CODE_OF_CONDUCT.md`.
 
 For feature discussion or bug reports, open a GitHub issue using the templates under `.github/ISSUE_TEMPLATE/`.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
